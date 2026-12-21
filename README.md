@@ -27,7 +27,7 @@ Unity를 활용한 게임 개발과 객체지향 소프트웨어 설계에 관�
 | Project | Description | Tech Stack | Type |
 | :--- | :--- | :--- | :---: |
 | [My Fresh Mushroom](https://github.com/Diapencil/my-fresh-mushroom) | 버섯 재배와 숲 탐험 및 복원을 중심으로 한 2D 힐링 타이쿤 게임 | Unity, C# | 개인 |
-| [SheepSheep Burger](https://github.com/Diapencil/TutorialProject-2026) | 손님의 주문에 따라 햄버거를 제작하고 매장을 운영하는 2D 타이쿤 게임 | Unity, C# | 팀 |
+| [SheepSheep Burger](https://github.com/Diapencil/TutorialProject-2026) | 손님의 주문에 따라 햄버거를 제작하고 매장을 운영하는 2D 요리 경영 시뮬레이션 게임 | Unity, C# | 팀 |
 | Elevator Simulation | 4가지 엘리베이터 배정 알고리즘의 성능 비교 및 시각화 프로그램 | C++ | 개인 |
 
 ## Education
