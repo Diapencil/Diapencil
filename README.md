@@ -37,7 +37,7 @@ Unity를 활용한 게임 개발과 객체지향 소프트웨어 설계에 관�
 ## Contact
 
 - Email : albertjw7@naver.com
-- Portfolio : PDF(준비중)
+- Portfolio : [PDF](https://drive.google.com/file/d/1oj60PWyidiN9-_crW5A9zEpa-eC3nOMY/view?usp=sharing)
 
 <!--
 **Diapencil/Diapencil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
